@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!-- <!-- <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -89,6 +89,402 @@ grid.addEventListener('click',function(e){var c=e.target.closest('.card');if(!c)
 box.addEventListener('click',function(){box.close()});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
 document.querySelectorAll('h2,.two p,.row,.chips span,.card,.cgrid a').forEach(function(el,i){el.classList.add('rv');var s=el.parentNode;el.style.setProperty('--d',((([].indexOf.call(s.children,el))%6)*.08)+'s');io.observe(el)});
+</script>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sarah Hany Zarief | Graphic Designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><b>SHZ</b><div><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+<div class="l">
+<small>Hello, I'm</small>
+<h1><span><i>Sarah Hany</i></span><span><i>Zarief</i></span><span><i>Graphic Designer</i></span></h1>
+<p>Computer Science student passionate about creating visually engaging designs using Adobe Photoshop and Canva.</p>
+<div class="btns"><a class="btn f" href="#projects">View Projects</a>
+    <a class="btn" href="Sarah_Hany_CV.pdf" download>Download CV</a></div>
+</div>
+<div class="r">
+<svg class="spin" viewBox="0 0 100 100" aria-hidden="true"><path id="c" fill="none" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/>
+    <text font-family="Anton,Impact,sans-serif" font-size="12" fill="#5e442e" letter-spacing="2"><textPath href="#c">AVAILABLE FOR WORK ✦ AVAILABLE FOR WORK ✦</textPath></text></svg>
+<div class="ring" aria-hidden="true"></div><img class="photo" src="images/me.jpg" alt="Sarah Hany Zarief">
+</div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div>Sarah Hany Zarief <b>✦</b> Graphic Designer <b>✦</b> Photoshop <b>✦</b> Illustrator <b>✦</b> Canva <b>✦</b> Sarah Hany Zarief <b>✦</b> Graphic Designer <b>✦</b> Photoshop <b>✦</b> Illustrator <b>✦</b> Canva <b>✦</b> Sarah Hany Zarief <b>✦</b> Graphic Designer <b>✦</b> Photoshop <b>✦</b> Illustrator <b>✦</b> Canva <b>✦</b> Sarah Hany Zarief <b>✦</b> Graphic Designer <b>✦</b> Photoshop <b>✦</b> Illustrator <b>✦</b> Canva <b>✦</b></div></div>
+
+<section id="about" class="two">
+<h2>About me</h2>
+<p>I'm a Computer Science student at The Egyptian E-Learning University (EELU). I enjoy creating posters, social media designs, branding materials, and visual content using Adobe Photoshop and Canva. I'm passionate about creativity and always looking to improve my design skills.</p>
+</section>
+
+<section id="education" class="edu">
+<h2>Education</h2>
+<div class="row"><h3>The Egyptian E-Learning University</h3><span>Expected graduation: 2026</span><p>Bachelor of Computer and Information Sciences</p></div>
+<div class="row"><h3>Graphic Camp</h3><span>2025</span><p>Graphic Design Training</p></div>
+<div class="row"><h3>Digital Egypt Pioneers Initiative (DEPI)</h3><span>2025 – Present</span><p>Flutter Development Track</p></div>
+</section>
+
+<section id="skills" class="skills">
+<h2>Skills</h2>
+<div class="chips"><span>Adobe Photoshop</span><span>Adobe Illustrator</span><span>Canva</span><span>Poster Design</span><span>Social Media Design</span><span>Typography</span><span>Color Theory</span><span>Layout Design</span><span>Photo Editing</span></div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="filters" id="filters" role="group" aria-label="Filter projects by category">
+
+<button type="button" class="on" data-filter="all" aria-pressed="true">All</button>  
+
+<button type="button" data-filter="client" aria-pressed="false"> Delivery App Campaign</button>
+
+<button type="button" data-filter="client" aria-pressed="false">Restaurant Social Media</button>
+
+<button type="button" data-filter="food" aria-pressed="false">Real Estate Ads</button>
+
+<button type="button" data-filter="beauty" aria-pressed="false">Fitness &amp; Wellness</button>
+
+<button type="button" data-filter="beauty" aria-pressed="false">Travel &amp; Tourism</button>
+
+<button type="button" data-filter="beauty" aria-pressed="false">Beauty &amp; Cosmetics</button>
+
+<button type="button" data-filter="beauty" aria-pressed="false">Logo &amp; Branding</button>
+
+<button type="button" data-filter="concept" aria-pressed="false">Personal Concepts</button>
+</div>
+
+<div class="grid" id="grid">
+
+<!-- Product Concepts -->
+<button class="card" data-cat="concept" data-full="images/p13.jpg"><div class="wrap"><img src="images/p13.jpg" width="581" height="837" alt="Ride Booking Ad" loading="lazy"></div><h3>Ride Booking Ad</h3><small>Concept poster</small></button>
+<button class="card" data-cat="concept" data-full="images/p14.jpg"><div class="wrap"><img src="images/p14.jpg" width="581" height="837" alt="Denim &amp; Leather: Social Media Ad Concept" loading="lazy"></div><h3>Mystery Bag Ad</h3><small>Concept poster</small></button>
+<button class="card" data-cat="concept" data-full="images/p15.jpg"><div class="wrap"><img src="images/p15.jpg" width="581" height="837" alt="Ride Booking Ad" loading="lazy"></div><h3>Ride Booking Ad</h3><small>Ancient Egypt Delivery</small></button>
+<button class="card" data-cat="concept" data-full="images/p16.jpg"><div class="wrap"><img src="images/p16.jpg" width="581" height="837" alt="Ride Booking Ad" loading="lazy"></div><h3>Doorstep Delivery</h3><small>Concept poster</small></button>
+
+<!-- Food & Beverage -->
+<button class="card" data-cat="food" data-full="images/p10.jpg"><div class="wrap"><img src="images/p10.jpg" width="581" height="837" alt="Iced Coffee Poster" loading="lazy"></div><h3>Iced Coffee Poster</h3><small>Poster design</small></button>
+<button class="card" data-cat="food" data-full="images/p5.jpg"><div class="wrap"><img src="images/p5.jpg" width="592" height="591" alt="Burger social media ad" loading="lazy"></div><h3>Hot &amp; Special Burger</h3><small>Social media ad</small></button>
+<button class="card" data-cat="food" data-full="images/p4.jpg"><div class="wrap"><img src="images/p4.jpg" width="800" height="460" alt="Orange drink photo manipulation" loading="lazy"></div><h3>Orange Splash</h3><small>Photo manipulation</small></button>
+
+<!-- Beauty & Cosmetics -->
+<button class="card" data-cat="beauty" data-full="images/p8.jpg"><div class="wrap"><img src="images/p8.jpg" width="941" height="1672" alt="Natural Beauty story design" loading="lazy"></div><h3>Natural Beauty</h3><small>Social media story</small></button>
+<button class="card" data-cat="beauty" data-full="images/p7.jpg"><div class="wrap"><img src="images/p7.jpg" width="1000" height="1000" alt="Lumiere Beauty ad" loading="lazy"></div><h3>Lumière Beauty</h3><small>Product ad</small></button>
+<button class="card" data-cat="beauty" data-full="images/p6.jpg"><div class="wrap"><img src="images/p6.jpg" width="627" height="583" alt="Wink lip balm design" loading="lazy"></div><h3>Wink Lip Balm</h3><small>Product design</small></button>
+
+<!-- Branding (Mickey بتظهر هنا وفي Beauty) -->
+<button class="card" data-cat="branding beauty" data-full="images/p1.jpg"><div class="wrap"><img src="images/p1.jpg" width="513" height="694" alt="Mickey logo design" loading="lazy"></div><h3>Mickey</h3><small>Logo &amp; branding</small></button>
+<button class="card" data-cat="branding" data-full="images/p3.jpg"><div class="wrap"><img src="images/p3.jpg" width="1000" height="1000" alt="Viziato handmade logo" loading="lazy"></div><h3>Viziato</h3><small>Logo &amp; branding</small></button>
+
+<!-- Client Campaigns -->
+<button class="card" data-cat="client" data-full="images/p2.jpg"><div class="wrap"><img src="images/p2.jpg" width="601" height="600" alt="Cairo and Fayoum trip poster" loading="lazy"></div><h3>Cairo &amp; Fayoum Trip</h3><small>Trip poster</small></button>
+
+<!-- لإضافة مشروع جديد: انسخي كارت وغيري data-cat والصورة والعنوان.
+     data-cat ممكن يبقى أكتر من كاتيجوري بمسافة: data-cat="client food" -->
+
+</div>
+<p class="empty" id="empty" hidden>No projects in this category yet — coming soon ✦</p>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact me</h2>
+<div class="cgrid">
+<a href="https://wa.me/201272429256"><span>WhatsApp</span><small>01272429256</small></a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sarahmajor537@gmail.com&amp;su=Hello%20Sarah" target="_blank" rel="noopener"><span>Email</span><small>sarahmajor537@gmail.com</small></a>
+<a href="https://www.linkedin.com/in/sarah-hany-30a0a1247/" target="_blank" rel="noopener"><span>LinkedIn</span><small>sarah-hany</small></a>
+<a href="https://github.com/sarahany44" target="_blank" rel="noopener"><span>GitHub</span><small>sarahany44</small></a>
+</div>
+</section>
+
+<footer>© 2026 Sarah Hany Zarief</footer>
+
+<dialog id="box"><button aria-label="Close">×</button><img alt=""></dialog>
+<script>
+document.documentElement.classList.add('js');
+var box=document.getElementById('box'),big=box.querySelector('img'),grid=document.getElementById('grid');
+var bar=document.getElementById('filters'),empty=document.getElementById('empty');
+var cards=[].slice.call(grid.querySelectorAll('.card')),n=0,current='all';
+
+/* الكروت اللي تطابق الكاتيجوري الحالية */
+function inCat(c,f){return f==='all'||c.dataset.cat.split(' ').indexOf(f)>-1}
+
+/* توزيع الكروت على الأعمدة (masonry) — بيشتغل على الكروت الظاهرة بس */
+function build(force){
+  var k=innerWidth<640?1:innerWidth<900?2:3;
+  if(k===n&&!force)return;
+  n=k;
+  var list=cards.filter(function(c){return inCat(c,current)});
+  var cols=[],hs=[];grid.innerHTML='';
+  for(var i=0;i<k;i++){var d=document.createElement('div');d.className='col';grid.appendChild(d);cols.push(d);hs.push(0)}
+  list.forEach(function(c){
+    var im=c.querySelector('img'),m=hs.indexOf(Math.min.apply(null,hs));
+    cols[m].appendChild(c);
+    hs[m]+=im.getAttribute('height')/im.getAttribute('width')+.25;
+  });
+  empty.hidden=list.length>0;
+  return list;
+}
+
+/* عدّاد المشاريع جوه كل زر */
+[].forEach.call(bar.querySelectorAll('button'),function(b){
+  var f=b.dataset.filter,c=cards.filter(function(x){return inCat(x,f)}).length,s=document.createElement('b');
+  s.textContent=c;b.appendChild(s);
+});
+
+build(true);
+addEventListener('resize',function(){build()});
+
+/* الضغط على كاتيجوري */
+bar.addEventListener('click',function(e){
+  var b=e.target.closest('button');if(!b||b.dataset.filter===current)return;
+  current=b.dataset.filter;
+  [].forEach.call(bar.querySelectorAll('button'),function(x){
+    var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);
+  });
+  var list=build(true);
+  list.forEach(function(c,i){
+    c.classList.add('rv','in');
+    c.classList.remove('pop');void c.offsetWidth;
+    c.style.animationDelay=(i*.06)+'s';
+    c.classList.add('pop');
+  });
+});
+
+grid.addEventListener('click',function(e){var c=e.target.closest('.card');if(!c)return;big.src=c.dataset.full;big.alt=c.querySelector('img').alt;box.showModal()});
+box.addEventListener('click',function(){box.close()});
+
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('h2,.two p,.row,.chips span,.card,.cgrid a').forEach(function(el,i){el.classList.add('rv');var s=el.parentNode;el.style.setProperty('--d',((([].indexOf.call(s.children,el))%6)*.08)+'s');io.observe(el)});
+</script>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sarah Hany Zarief | Graphic Designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><b>SHZ</b><div><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+<div class="l">
+<small>Hello, I'm</small>
+<h1><span><i>Sarah Hany</i></span><span><i>Zarief</i></span><span><i>Graphic Designer</i></span></h1>
+<p>Computer Science student passionate about creating visually engaging designs using Adobe Photoshop and Canva.</p>
+<div class="btns"><a class="btn f" href="#projects">View Projects</a>
+    <a class="btn" href="Sarah_Hany_CV.pdf" download>Download CV</a></div>
+</div>
+<div class="r">
+<svg class="spin" viewBox="0 0 100 100" aria-hidden="true"><path id="c" fill="none" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/>
+    <text font-family="Anton,Impact,sans-serif" font-size="12" fill="#5e442e" letter-spacing="2"><textPath href="#c">AVAILABLE FOR WORK ✦ AVAILABLE FOR WORK ✦</textPath></text></svg>
+<div class="ring" aria-hidden="true"></div><img class="photo" src="images/me.jpg" alt="Sarah Hany Zarief">
+</div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div>Sarah Hany Zarief <b>✦</b> Graphic Designer <b>✦</b> Photoshop <b>✦</b> Illustrator <b>✦</b> Canva <b>✦</b> Sarah Hany Zarief <b>✦</b> Graphic Designer <b>✦</b> Photoshop <b>✦</b> Illustrator <b>✦</b> Canva <b>✦</b> Sarah Hany Zarief <b>✦</b> Graphic Designer <b>✦</b> Photoshop <b>✦</b> Illustrator <b>✦</b> Canva <b>✦</b> Sarah Hany Zarief <b>✦</b> Graphic Designer <b>✦</b> Photoshop <b>✦</b> Illustrator <b>✦</b> Canva <b>✦</b></div></div>
+
+<section id="about" class="two">
+<h2>About me</h2>
+<p>I'm a Computer Science student at The Egyptian E-Learning University (EELU). I enjoy creating posters, social media designs, branding materials, and visual content using Adobe Photoshop and Canva. I'm passionate about creativity and always looking to improve my design skills.</p>
+</section>
+
+<section id="education" class="edu">
+<h2>Education</h2>
+<div class="row"><h3>The Egyptian E-Learning University</h3><span>Expected graduation: 2026</span><p>Bachelor of Computer and Information Sciences</p></div>
+<div class="row"><h3>Graphic Camp</h3><span>2025</span><p>Graphic Design Training</p></div>
+<div class="row"><h3>Digital Egypt Pioneers Initiative (DEPI)</h3><span>2025 – Present</span><p>Flutter Development Track</p></div>
+</section>
+
+<section id="skills" class="skills">
+<h2>Skills</h2>
+<div class="chips"><span>Adobe Photoshop</span><span>Adobe Illustrator</span><span>Canva</span><span>Poster Design</span><span>Social Media Design</span><span>Typography</span><span>Color Theory</span><span>Layout Design</span><span>Photo Editing</span></div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<!-- كروت الكاتيجوريز (بتتبني من الـ JS) -->
+<div class="cats" id="cats"></div>
+
+<!-- صفحة الكاتيجوري المفتوحة -->
+<div class="view" id="view" hidden>
+  <div class="vbar">
+    <button type="button" id="back">← All categories</button>
+    <h3 id="vtitle"></h3>
+  </div>
+
+  <div class="grid" id="grid">
+
+  <!-- Delivery App Campaign -->
+  <button class="card" data-cat="delivery" data-full="images/p13.jpg"><div class="wrap"><img src="images/p13.jpg" width="1080" height="1350" alt="Ride Booking Ad" loading="lazy"></div><h3>Ride Booking Ad</h3><small>Social media ad</small></button>
+  <button class="card" data-cat="delivery" data-full="images/p14.jpg"><div class="wrap"><img src="images/p14.jpg" width="1080" height="1350" alt="Mystery Bag Ad" loading="lazy"></div><h3>Mystery Bag Ad</h3><small>Social media ad</small></button>
+  <button class="card" data-cat="delivery" data-full="images/p16.jpg"><div class="wrap"><img src="images/p16.jpg" width="1080" height="1350" alt="Ancient Egypt Delivery" loading="lazy"></div><h3>Ancient Egypt Delivery</h3><small>Social media ad</small></button>
+  <button class="card" data-cat="delivery" data-full="images/p15.jpg"><div class="wrap"><img src="images/p15.jpg" width="1080" height="1350" alt="Doorstep Delivery" loading="lazy"></div><h3>Doorstep Delivery</h3><small>Social media ad</small></button>
+
+  <!-- Restaurant Social Media -->
+  <button class="card" data-cat="restaurant" data-full="images/p19.jpg"><div class="wrap"><img src="images/p19.jpg" width="1080" height="1350" alt="Monthly Meals Concept" loading="lazy"></div><h3>Monthly Meals Concept</h3><small>Social media post</small></button>
+  <button class="card" data-cat="restaurant" data-full="images/p18.jpg"><div class="wrap"><img src="images/p18.jpg" width="1080" height="1350" alt="Friday Breakfast Post" loading="lazy"></div><h3>Friday Breakfast Post</h3><small>Social media post</small></button>
+  <button class="card" data-cat="restaurant" data-full="images/p23.jpg"><div class="wrap"><img src="images/p23.jpg" width="1080" height="1350" alt="Charity Campaign Post" loading="lazy"></div><h3>Charity Campaign Post</h3><small>Social media post</small></button>
+
+  <!-- Real Estate Ads -->
+  <button class="card" data-cat="realestate" data-full="images/p20.jpg"><div class="wrap"><img src="images/p20.jpg" width="1080" height="1350" alt="Commercial Units Ad: Night" loading="lazy"></div><h3>Commercial Units Ad: Night</h3><small>Real estate ad</small></button>
+  <button class="card" data-cat="realestate" data-full="images/p21.jpg"><div class="wrap"><img src="images/p21.jpg" width="1080" height="1350" alt="Commercial Units Ad: Day" loading="lazy"></div><h3>Commercial Units Ad: Day</h3><small>Real estate ad</small></button>
+
+  <!-- Fitness & Wellness -->
+  <button class="card" data-cat="fitness" data-full="images/p22.jpg"><div class="wrap"><img src="images/p22.jpg" width="1080" height="1350" alt="Massage Sessions Offer" loading="lazy"></div><h3>Massage Sessions Offer</h3><small>Promo ad</small></button>
+  <button class="card" data-cat="fitness" data-full="images/p17.jpg"><div class="wrap"><img src="images/p17.jpg" width="1080" height="1350" alt="Women's Fitness Campaign" loading="lazy"></div><h3>Women's Fitness Campaign</h3><small>Social media ad</small></button>
+
+  <!-- Travel & Tourism -->
+  <button class="card" data-cat="travel" data-full="images/p12.jpg"><div class="wrap"><img src="images/p12.jpg" width="1080" height="1350" alt="Umrah Trip Ad" loading="lazy"></div><h3>Umrah Trip Ad</h3><small>Social media ad</small></button>
+  <button class="card" data-cat="travel" data-full="images/p2.jpg"><div class="wrap"><img src="images/p2.jpg" width="601" height="600" alt="Cairo and Fayoum Trip" loading="lazy"></div><h3>Cairo &amp; Fayoum Trip</h3><small>Trip poster</small></button>
+
+  <!-- Beauty & Cosmetics -->
+  <button class="card" data-cat="beauty" data-full="images/p8.jpg"><div class="wrap"><img src="images/p8.jpg" width="563" height="1000" alt="Natural Beauty Story" loading="lazy"></div><h3>Natural Beauty Story</h3><small>Social media story</small></button>
+  <button class="card" data-cat="beauty" data-full="images/p7.jpg"><div class="wrap"><img src="images/p7.jpg" width="1000" height="1000" alt="Foundation Product Ad" loading="lazy"></div><h3>Foundation Product Ad</h3><small>Product ad</small></button>
+  <button class="card" data-cat="beauty" data-full="images/p6.jpg"><div class="wrap"><img src="images/p6.jpg" width="627" height="583" alt="Lip Balm Design" loading="lazy"></div><h3>Lip Balm Design</h3><small>Product design</small></button>
+  <button class="card" data-cat="branding beauty" data-full="images/p1.jpg"><div class="wrap"><img src="images/p1.jpg" width="513" height="694" alt="Makeup and Accessories Logo" loading="lazy"></div><h3>Makeup &amp; Accessories Logo</h3><small>Logo &amp; branding</small></button>
+
+  <!-- Logo & Branding -->
+  <button class="card" data-cat="branding" data-full="images/p3.jpg"><div class="wrap"><img src="images/p3.jpg" width="1000" height="1000" alt="Handmade Knitwear Logo" loading="lazy"></div><h3>Handmade Knitwear Logo</h3><small>Logo &amp; branding</small></button>
+
+  <!-- Personal Concepts -->
+  <button class="card" data-cat="concept" data-full="images/p11.jpg"><div class="wrap"><img src="images/p11.jpg" width="592" height="843" alt="Denim Bag Ad" loading="lazy"></div><h3>Denim Bag Ad</h3><small>Concept poster</small></button>
+  <button class="card" data-cat="concept" data-full="images/p10.jpg"><div class="wrap"><img src="images/p10.jpg" width="589" height="832" alt="Iced Coffee Poster" loading="lazy"></div><h3>Iced Coffee Poster</h3><small>Concept poster</small></button>
+  <button class="card" data-cat="concept" data-full="images/p9.jpg"><div class="wrap"><img src="images/p9.jpg" width="581" height="837" alt="Supercar Poster" loading="lazy"></div><h3>Supercar Poster</h3><small>Concept poster</small></button>
+  <button class="card" data-cat="concept" data-full="images/p5.jpg"><div class="wrap"><img src="images/p5.jpg" width="592" height="591" alt="Burger Ad" loading="lazy"></div><h3>Burger Ad</h3><small>Social media ad</small></button>
+  <button class="card" data-cat="concept" data-full="images/p4.jpg"><div class="wrap"><img src="images/p4.jpg" width="800" height="460" alt="Orange Splash" loading="lazy"></div><h3>Orange Splash</h3><small>Photo manipulation</small></button>
+
+  <!-- لإضافة مشروع جديد: انسخي كارت وغيري data-cat والصورة والعنوان.
+       data-cat ممكن يبقى أكتر من كاتيجوري بمسافة: data-cat="delivery restaurant" -->
+
+  </div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact me</h2>
+<div class="cgrid">
+<a href="https://wa.me/201272429256"><span>WhatsApp</span><small>01272429256</small></a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sarahmajor537@gmail.com&amp;su=Hello%20Sarah" target="_blank" rel="noopener"><span>Email</span><small>sarahmajor537@gmail.com</small></a>
+<a href="https://www.linkedin.com/in/sarah-hany-30a0a1247/" target="_blank" rel="noopener"><span>LinkedIn</span><small>sarah-hany</small></a>
+<a href="https://github.com/sarahany44" target="_blank" rel="noopener"><span>GitHub</span><small>sarahany44</small></a>
+</div>
+</section>
+
+<footer>© 2026 Sarah Hany Zarief</footer>
+
+<dialog id="box"><button aria-label="Close">×</button><img alt=""></dialog>
+
+<script>
+document.documentElement.classList.add('js');
+
+var box=document.getElementById('box'),big=box.querySelector('img'),grid=document.getElementById('grid');
+var catsEl=document.getElementById('cats'),view=document.getElementById('view'),
+    vtitle=document.getElementById('vtitle'),back=document.getElementById('back');
+var cards=[].slice.call(grid.querySelectorAll('.card')),n=0,current=null;
+
+/* عرّفي الكاتيجوريز هنا (الـ id لازم يطابق data-cat في الكروت) */
+var CATS=[
+  {id:'delivery',   name:'Delivery App Campaign'},
+  {id:'restaurant', name:'Restaurant Social Media'},
+  {id:'realestate', name:'Real Estate Ads'},
+  {id:'fitness',    name:'Fitness & Wellness'},
+  {id:'travel',     name:'Travel & Tourism'},
+  {id:'beauty',     name:'Beauty & Cosmetics'},
+  {id:'branding',   name:'Logo & Branding'},
+  {id:'concept',    name:'Personal Concepts'}
+];
+
+function inCat(c,f){return c.dataset.cat.split(' ').indexOf(f)>-1}
+
+/* بناء كروت الكاتيجوريز: الغلاف = أول مشروع فيها */
+CATS.forEach(function(cat){
+  var list=cards.filter(function(c){return inCat(c,cat.id)});
+  if(!list.length)return;
+  var b=document.createElement('button');
+  b.type='button';b.className='cat';b.dataset.id=cat.id;
+  var im=document.createElement('img');
+  im.src=list[0].querySelector('img').getAttribute('src');
+  im.alt=cat.name;im.loading='lazy';
+  var t=document.createElement('div');t.className='t';
+  var h=document.createElement('h3');h.textContent=cat.name;
+  var s=document.createElement('small');
+  s.textContent=list.length+(list.length===1?' project':' projects');
+  t.appendChild(h);t.appendChild(s);
+  b.appendChild(im);b.appendChild(t);
+  catsEl.appendChild(b);
+});
+
+/* توزيع الكروت على أعمدة (masonry) للكاتيجوري المفتوحة */
+function build(force){
+  if(!current)return;
+  var k=innerWidth<640?1:innerWidth<900?2:3;
+  if(k===n&&!force)return;
+  n=k;
+  var list=cards.filter(function(c){return inCat(c,current)});
+  var cols=[],hs=[];grid.innerHTML='';
+  for(var i=0;i<k;i++){var d=document.createElement('div');d.className='col';grid.appendChild(d);cols.push(d);hs.push(0)}
+  list.forEach(function(c){
+    var im=c.querySelector('img'),m=hs.indexOf(Math.min.apply(null,hs));
+    cols[m].appendChild(c);
+    hs[m]+=im.getAttribute('height')/im.getAttribute('width')+.25;
+  });
+  return list;
+}
+
+function goTop(){document.getElementById('projects').scrollIntoView({behavior:'smooth'})}
+
+function openCat(id){
+  current=id;
+  var cat=CATS.filter(function(c){return c.id===id})[0];
+  vtitle.textContent=cat.name;
+  catsEl.hidden=true;view.hidden=false;
+  var list=build(true);
+  list.forEach(function(c,i){
+    c.classList.add('rv','in');
+    c.classList.remove('pop');void c.offsetWidth;
+    c.style.animationDelay=(i*.07)+'s';
+    c.classList.add('pop');
+  });
+  goTop();
+}
+
+function closeCat(){
+  current=null;
+  view.hidden=true;catsEl.hidden=false;
+  goTop();
+}
+
+catsEl.addEventListener('click',function(e){
+  var b=e.target.closest('.cat');if(b)openCat(b.dataset.id);
+});
+back.addEventListener('click',closeCat);
+addEventListener('resize',function(){build()});
+
+/* Lightbox */
+grid.addEventListener('click',function(e){var c=e.target.closest('.card');if(!c)return;big.src=c.dataset.full;big.alt=c.querySelector('img').alt;box.showModal()});
+box.addEventListener('click',function(){box.close()});
+
+/* Scroll reveal */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('h2,.two p,.row,.chips span,.cat,.cgrid a').forEach(function(el){
+  el.classList.add('rv');
+  var s=el.parentNode;
+  el.style.setProperty('--d',(([].indexOf.call(s.children,el))%6)*.08+'s');
+  io.observe(el);
+});
 </script>
 </body>
 </html>
